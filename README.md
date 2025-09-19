@@ -4,7 +4,7 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Desktop-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-orange)
+![Status](https://img.shields.io/badge/Status-Finalizado-brightgreen)
 
 Aplicativo Flutter para gerenciamento de transações — um starter app multi-plataforma pensado como base para aplicações de controle financeiro.
 
